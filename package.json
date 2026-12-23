@@ -1,0 +1,14 @@
+{
+  "name": "hidden-rule",
+  "version": "1.0.0",
+  "description": "A tracking HUD that splits moving targets into two colors by one hidden motion rule. Can you guess it?",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "defimaren",
+  "repository": "github:defimaren/hidden-rule",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test"
+  }
+}

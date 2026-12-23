@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hidden Rule</title>
+<meta name="description" content="Two colors. One hidden motion rule. Can you guess it?">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230b0714'/><path d='M4 12V4h8' stroke='%23b26bff' stroke-width='4' fill='none'/><path d='M28 20v8h-8' stroke='%23ffb238' stroke-width='4' fill='none'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1 class="sr">Hidden Rule</h1>
+  <div class="stage">
+    <canvas id="stage" width="1600" height="900" aria-label="Tracking display: moving targets in two colors"></canvas>
+    <div class="options" role="group" aria-label="What makes them purple?">
+      <button id="opt0"></button><button id="opt1"></button><button id="opt2"></button><button id="opt3"></button>
+    </div>
+  </div>
+  <div class="bar">
+    <button id="next" class="main">New round</button>
+    <button id="pause">Pause</button>
+    <button id="record">Record clip</button>
+    <span class="gap"></span>
+    <button id="demo">Demo street</button>
+    <button id="open">Open video</button>
+    <button id="camera">Use camera</button>
+    <button id="night" aria-pressed="false">Night vision</button>
+    <label>Rule <select id="rule"><option value="">Surprise me</option></select></label>
+  </div>
+  <p id="status" class="sr" role="status"></p>
+</main>
+<input id="file" type="file" accept="video/*" hidden>
+<video id="video" muted loop playsinline></video>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
